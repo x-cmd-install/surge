@@ -14,12 +14,12 @@ x install surge
 
 ## Code insight
 
-Total: **86,304** lines of code across **463** files in the top 5 languages.
+Total: **86,697** lines of code across **467** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 74,408 | 4,032 | 10,035 | 427 |
-| Json | 5,463 | 0 | 0 | 9 |
+| Go | 74,605 | 4,037 | 10,046 | 429 |
+| Json | 5,480 | 0 | 0 | 11 |
 | TypeScript | 3,421 | 209 | 546 | 18 |
 | Tsx | 1,020 | 4 | 96 | 8 |
 | Css | 941 | 18 | 152 | 1 |
@@ -32,49 +32,51 @@ Total: **86,304** lines of code across **463** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `ext-v2.1.4` (2026-11-25)
+- **Latest**: `v0.13.1` (2026-12-04)
 - **Last commit**: 2026-12-04
-- **Assets in release**: 16
+- **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 3,654 · **Forks**: 162 · **Open issues**: 233 · **Contributors**: 40
+- **Stars**: 3,655 · **Forks**: 162 · **Open issues**: 233 · **Contributors**: 40
 
 ## Totals (cumulative)
 
-- **Releases**: 68 · **Merged PRs**: 458 · **Open PRs**: 15 · **Closed issues**: 188 · **Open issues**: 45 · **Commits**: 710
+- **Releases**: 69 · **Merged PRs**: 460 · **Open PRs**: 13 · **Closed issues**: 188 · **Open issues**: 45 · **Commits**: 712
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 4 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-05 | 6 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-07 | 15 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-09 | 68 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-14 | 68 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-05 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-06 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-06 | 7 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-08 | 16 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-10 | 69 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-15 | 69 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/surge-downloader/surge/releases/download/v0.13.0/checksums.txt) | 1.1 KiB | `other` |
-| [fonts.zip](https://github.com/surge-downloader/surge/releases/download/v0.13.0/fonts.zip) | 5.3 MiB | `other` |
-| [Surge_0.13.0_darwin_amd64.tar.gz](https://github.com/surge-downloader/surge/releases/download/v0.13.0/Surge_0.13.0_darwin_amd64.tar.gz) | 6.3 MiB | `native/darwin/x64` |
-| [Surge_0.13.0_darwin_arm64.tar.gz](https://github.com/surge-downloader/surge/releases/download/v0.13.0/Surge_0.13.0_darwin_arm64.tar.gz) | 5.9 MiB | `native/darwin/arm64` |
-| [Surge_0.13.0_freebsd_386.tar.gz](https://github.com/surge-downloader/surge/releases/download/v0.13.0/Surge_0.13.0_freebsd_386.tar.gz) | 6.1 MiB | `native/unknown` |
-| [Surge_0.13.0_freebsd_amd64.tar.gz](https://github.com/surge-downloader/surge/releases/download/v0.13.0/Surge_0.13.0_freebsd_amd64.tar.gz) | 6.3 MiB | `native/linux/x64` |
-| [Surge_0.13.0_freebsd_arm64.tar.gz](https://github.com/surge-downloader/surge/releases/download/v0.13.0/Surge_0.13.0_freebsd_arm64.tar.gz) | 5.8 MiB | `native/linux/arm64` |
-| [Surge_0.13.0_linux_386.tar.gz](https://github.com/surge-downloader/surge/releases/download/v0.13.0/Surge_0.13.0_linux_386.tar.gz) | 6.1 MiB | `native/unknown` |
-| [Surge_0.13.0_linux_amd64.tar.gz](https://github.com/surge-downloader/surge/releases/download/v0.13.0/Surge_0.13.0_linux_amd64.tar.gz) | 6.3 MiB | `native/linux/x64` |
-| [Surge_0.13.0_linux_arm64.tar.gz](https://github.com/surge-downloader/surge/releases/download/v0.13.0/Surge_0.13.0_linux_arm64.tar.gz) | 5.8 MiB | `native/linux/arm64` |
-| [Surge_0.13.0_linux_x86_64.AppImage](https://github.com/surge-downloader/surge/releases/download/v0.13.0/Surge_0.13.0_linux_x86_64.AppImage) | 7.1 MiB | `native/linux/x64` |
-| [Surge_0.13.0_linux_x86_64.AppImage.zsync](https://github.com/surge-downloader/surge/releases/download/v0.13.0/Surge_0.13.0_linux_x86_64.AppImage.zsync) | 21.5 KiB | `native/linux/x64` |
-| [Surge_0.13.0_windows_386.zip](https://github.com/surge-downloader/surge/releases/download/v0.13.0/Surge_0.13.0_windows_386.zip) | 6.3 MiB | `native/win/x64` |
-| [Surge_0.13.0_windows_amd64.zip](https://github.com/surge-downloader/surge/releases/download/v0.13.0/Surge_0.13.0_windows_amd64.zip) | 6.5 MiB | `native/win/x64` |
-| [Surge_0.13.0_windows_arm64.zip](https://github.com/surge-downloader/surge/releases/download/v0.13.0/Surge_0.13.0_windows_arm64.zip) | 5.8 MiB | `native/win/arm64` |
-| [themes.zip](https://github.com/surge-downloader/surge/releases/download/v0.13.0/themes.zip) | 2.2 KiB | `other` |
+| [checksums.txt](https://github.com/surge-downloader/surge/releases/download/v0.13.1/checksums.txt) | 1.1 KiB | `other` |
+| [fonts.zip](https://github.com/surge-downloader/surge/releases/download/v0.13.1/fonts.zip) | 5.3 MiB | `other` |
+| [Surge_0.13.1_darwin_amd64.tar.gz](https://github.com/surge-downloader/surge/releases/download/v0.13.1/Surge_0.13.1_darwin_amd64.tar.gz) | 6.3 MiB | `native/darwin/x64` |
+| [Surge_0.13.1_darwin_arm64.tar.gz](https://github.com/surge-downloader/surge/releases/download/v0.13.1/Surge_0.13.1_darwin_arm64.tar.gz) | 6.0 MiB | `native/darwin/arm64` |
+| [Surge_0.13.1_freebsd_386.tar.gz](https://github.com/surge-downloader/surge/releases/download/v0.13.1/Surge_0.13.1_freebsd_386.tar.gz) | 6.1 MiB | `native/unknown` |
+| [Surge_0.13.1_freebsd_amd64.tar.gz](https://github.com/surge-downloader/surge/releases/download/v0.13.1/Surge_0.13.1_freebsd_amd64.tar.gz) | 6.3 MiB | `native/linux/x64` |
+| [Surge_0.13.1_freebsd_arm64.tar.gz](https://github.com/surge-downloader/surge/releases/download/v0.13.1/Surge_0.13.1_freebsd_arm64.tar.gz) | 5.8 MiB | `native/linux/arm64` |
+| [Surge_0.13.1_linux_386.tar.gz](https://github.com/surge-downloader/surge/releases/download/v0.13.1/Surge_0.13.1_linux_386.tar.gz) | 6.1 MiB | `native/unknown` |
+| [Surge_0.13.1_linux_amd64.tar.gz](https://github.com/surge-downloader/surge/releases/download/v0.13.1/Surge_0.13.1_linux_amd64.tar.gz) | 6.4 MiB | `native/linux/x64` |
+| [Surge_0.13.1_linux_arm64.tar.gz](https://github.com/surge-downloader/surge/releases/download/v0.13.1/Surge_0.13.1_linux_arm64.tar.gz) | 5.8 MiB | `native/linux/arm64` |
+| [Surge_0.13.1_linux_x86_64.AppImage](https://github.com/surge-downloader/surge/releases/download/v0.13.1/Surge_0.13.1_linux_x86_64.AppImage) | 7.1 MiB | `native/linux/x64` |
+| [Surge_0.13.1_linux_x86_64.AppImage.zsync](https://github.com/surge-downloader/surge/releases/download/v0.13.1/Surge_0.13.1_linux_x86_64.AppImage.zsync) | 21.5 KiB | `native/linux/x64` |
+| [Surge_0.13.1_windows_386.zip](https://github.com/surge-downloader/surge/releases/download/v0.13.1/Surge_0.13.1_windows_386.zip) | 6.4 MiB | `native/win/x64` |
+| [Surge_0.13.1_windows_amd64.zip](https://github.com/surge-downloader/surge/releases/download/v0.13.1/Surge_0.13.1_windows_amd64.zip) | 6.6 MiB | `native/win/x64` |
+| [Surge_0.13.1_windows_arm64.zip](https://github.com/surge-downloader/surge/releases/download/v0.13.1/Surge_0.13.1_windows_arm64.zip) | 6.0 MiB | `native/win/arm64` |
+| [Surge_0.13.1_windows_setup.exe](https://github.com/surge-downloader/surge/releases/download/v0.13.1/Surge_0.13.1_windows_setup.exe) | 21.2 MiB | `native/win/x64` |
+| [Surge_0.13.1_windows_setup.exe.sha256](https://github.com/surge-downloader/surge/releases/download/v0.13.1/Surge_0.13.1_windows_setup.exe.sha256) | 98 B | `native/win/x64` |
+| [themes.zip](https://github.com/surge-downloader/surge/releases/download/v0.13.1/themes.zip) | 2.2 KiB | `other` |
 
 ## Improve this data
 
@@ -85,4 +87,4 @@ Install metadata for surge lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:02:24Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:24:39Z._
