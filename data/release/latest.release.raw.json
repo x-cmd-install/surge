@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1077,
       "digest": "sha256:f0a983954f12bdaf4350e0d0f9fb4f21ba7c5687702ba83cdcbfdc1126070c89",
-      "download_count": 48,
+      "download_count": 79,
       "created_at": "2026-12-04T08:21:20Z",
       "updated_at": "2026-12-04T08:21:20Z",
       "browser_download_url": "https://github.com/SurgeDM/Surge/releases/download/v0.13.1/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 5523214,
       "digest": "sha256:09f7e8ec7673d1bd2790ceddbd587c58ccd62e65ae386490274f59487fbeccac",
-      "download_count": 16,
+      "download_count": 18,
       "created_at": "2026-12-04T08:21:20Z",
       "updated_at": "2026-12-04T08:21:21Z",
       "browser_download_url": "https://github.com/SurgeDM/Surge/releases/download/v0.13.1/fonts.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 6653693,
       "digest": "sha256:b5a6d1d4f07716faf5a742c84773c953324f319880f5bc224b036ee3dd8b625e",
-      "download_count": 35,
+      "download_count": 61,
       "created_at": "2026-12-04T08:21:17Z",
       "updated_at": "2026-12-04T08:21:18Z",
       "browser_download_url": "https://github.com/SurgeDM/Surge/releases/download/v0.13.1/Surge_0.13.1_darwin_amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 6269212,
       "digest": "sha256:46e9acc317ce789625ec17fb3f6158fc9352fa390e6d646a3de10783bb33f6d9",
-      "download_count": 88,
+      "download_count": 155,
       "created_at": "2026-12-04T08:21:17Z",
       "updated_at": "2026-12-04T08:21:18Z",
       "browser_download_url": "https://github.com/SurgeDM/Surge/releases/download/v0.13.1/Surge_0.13.1_darwin_arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 6396811,
       "digest": "sha256:fa6f1c06f76c0b3308087c609683712622fa6a31c5f4183cf3f531eb815ba9e6",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-04T08:21:17Z",
       "updated_at": "2026-12-04T08:21:18Z",
       "browser_download_url": "https://github.com/SurgeDM/Surge/releases/download/v0.13.1/Surge_0.13.1_freebsd_386.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 6645880,
       "digest": "sha256:508e4b41e77f24d7bc5e37be6a22939311485f51e06b187fc58e18b7dcab6576",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-04T08:21:18Z",
       "updated_at": "2026-12-04T08:21:19Z",
       "browser_download_url": "https://github.com/SurgeDM/Surge/releases/download/v0.13.1/Surge_0.13.1_freebsd_amd64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 6076100,
       "digest": "sha256:0374679a2568edb0d91c6e0adaa2371d4ab0b2166762d3b910b4e2d539ccfbc2",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-04T08:21:17Z",
       "updated_at": "2026-12-04T08:21:17Z",
       "browser_download_url": "https://github.com/SurgeDM/Surge/releases/download/v0.13.1/Surge_0.13.1_freebsd_arm64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 6444104,
       "digest": "sha256:cf90524f058d6d90b56ce93fb8a726c8deef3c126085dc1b271f1233748dabcc",
-      "download_count": 9,
+      "download_count": 12,
       "created_at": "2026-12-04T08:21:18Z",
       "updated_at": "2026-12-04T08:21:19Z",
       "browser_download_url": "https://github.com/SurgeDM/Surge/releases/download/v0.13.1/Surge_0.13.1_linux_386.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 6682370,
       "digest": "sha256:a050169ebb42994213caed0a3095c85b9c7853ebaf3823ff70c79328388c48f4",
-      "download_count": 177,
+      "download_count": 300,
       "created_at": "2026-12-04T08:21:18Z",
       "updated_at": "2026-12-04T08:21:19Z",
       "browser_download_url": "https://github.com/SurgeDM/Surge/releases/download/v0.13.1/Surge_0.13.1_linux_amd64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 6114302,
       "digest": "sha256:634f47c14aa9fb5e905f8c224468692ede9c6120a73f5bb0815767f892c2a0be",
-      "download_count": 39,
+      "download_count": 66,
       "created_at": "2026-12-04T08:21:18Z",
       "updated_at": "2026-12-04T08:21:19Z",
       "browser_download_url": "https://github.com/SurgeDM/Surge/releases/download/v0.13.1/Surge_0.13.1_linux_arm64.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 7436792,
       "digest": "sha256:f872f6d0758187f454ffe7544d453e8a1e89a19e843cbd3b004898f58702d2c0",
-      "download_count": 17,
+      "download_count": 26,
       "created_at": "2026-12-04T08:21:44Z",
       "updated_at": "2026-12-04T08:21:44Z",
       "browser_download_url": "https://github.com/SurgeDM/Surge/releases/download/v0.13.1/Surge_0.13.1_linux_x86_64.AppImage"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 22030,
       "digest": "sha256:c358b204ae30a0958523c4da7c6ef8d5eee18c2e40366e085a1bf9ea7d0a5ada",
-      "download_count": 14,
+      "download_count": 26,
       "created_at": "2026-12-04T08:21:44Z",
       "updated_at": "2026-12-04T08:21:44Z",
       "browser_download_url": "https://github.com/SurgeDM/Surge/releases/download/v0.13.1/Surge_0.13.1_linux_x86_64.AppImage.zsync"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 6735020,
       "digest": "sha256:9ab4bc8d8cace3c7e5706358e265f885a82d6b2b5188c2030f5fd10cc1cdcbc4",
-      "download_count": 61,
+      "download_count": 78,
       "created_at": "2026-12-04T08:21:19Z",
       "updated_at": "2026-12-04T08:21:20Z",
       "browser_download_url": "https://github.com/SurgeDM/Surge/releases/download/v0.13.1/Surge_0.13.1_windows_386.zip"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 6904996,
       "digest": "sha256:24a78b7a6d3134b2d357483ef7aef6b6759782a7e76258cd1286c398374e82c0",
-      "download_count": 170,
+      "download_count": 259,
       "created_at": "2026-12-04T08:21:20Z",
       "updated_at": "2026-12-04T08:21:20Z",
       "browser_download_url": "https://github.com/SurgeDM/Surge/releases/download/v0.13.1/Surge_0.13.1_windows_amd64.zip"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 6250144,
       "digest": "sha256:c24ee17143a03165b4c79406b5f6e8622a175c3ed4a664a795524d4863161b7e",
-      "download_count": 61,
+      "download_count": 80,
       "created_at": "2026-12-04T08:21:19Z",
       "updated_at": "2026-12-04T08:21:20Z",
       "browser_download_url": "https://github.com/SurgeDM/Surge/releases/download/v0.13.1/Surge_0.13.1_windows_arm64.zip"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 22210404,
       "digest": "sha256:8ba7950e75002f0b2c266c984a82cb28451af87a816e8c87b201dd731c4c8b01",
-      "download_count": 58,
+      "download_count": 99,
       "created_at": "2026-12-04T08:21:28Z",
       "updated_at": "2026-12-04T08:21:29Z",
       "browser_download_url": "https://github.com/SurgeDM/Surge/releases/download/v0.13.1/Surge_0.13.1_windows_setup.exe"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 98,
       "digest": "sha256:2a681f8fbdf98b07bc50297279e082bcbbb87f73c33286f4fe84faf87415a3d9",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-04T08:21:28Z",
       "updated_at": "2026-12-04T08:21:28Z",
       "browser_download_url": "https://github.com/SurgeDM/Surge/releases/download/v0.13.1/Surge_0.13.1_windows_setup.exe.sha256"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 2286,
       "digest": "sha256:b11c3299f467e73c3b41880a799859c6fd2e6132bbc0e2b24ac7a38d275baffc",
-      "download_count": 14,
+      "download_count": 16,
       "created_at": "2026-12-04T08:21:20Z",
       "updated_at": "2026-12-04T08:21:20Z",
       "browser_download_url": "https://github.com/SurgeDM/Surge/releases/download/v0.13.1/themes.zip"
