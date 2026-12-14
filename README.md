@@ -14,12 +14,12 @@ x install surge
 
 ## Code insight
 
-Total: **86,697** lines of code across **467** files in the top 5 languages.
+Total: **87,232** lines of code across **467** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Go | 74,605 | 4,037 | 10,046 | 429 |
-| Json | 5,480 | 0 | 0 | 11 |
+| Json | 6,015 | 0 | 0 | 11 |
 | TypeScript | 3,421 | 209 | 546 | 18 |
 | Tsx | 1,020 | 4 | 96 | 8 |
 | Css | 941 | 18 | 152 | 1 |
@@ -33,27 +33,27 @@ Total: **86,697** lines of code across **467** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.13.1` (2026-12-04)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-14
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 3,666 · **Forks**: 164 · **Open issues**: 233 · **Contributors**: 40
+- **Stars**: 3,666 · **Forks**: 167 · **Open issues**: 233 · **Contributors**: 40
 
 ## Totals (cumulative)
 
-- **Releases**: 69 · **Merged PRs**: 460 · **Open PRs**: 23 · **Closed issues**: 188 · **Open issues**: 45 · **Commits**: 712
+- **Releases**: 69 · **Merged PRs**: 466 · **Open PRs**: 16 · **Closed issues**: 188 · **Open issues**: 45 · **Commits**: 718
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-14 | 5 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-14 | 7 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-16 | 15 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-18 | 69 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-23 | 69 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-14 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-15 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-15 | 7 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-17 | 15 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-19 | 69 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-24 | 69 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for surge lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:09:13Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:32:12Z._
