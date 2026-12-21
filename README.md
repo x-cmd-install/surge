@@ -14,13 +14,13 @@ x install surge
 
 ## Code insight
 
-Total: **87,232** lines of code across **467** files in the top 5 languages.
+Total: **87,385** lines of code across **468** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 74,605 | 4,037 | 10,046 | 429 |
-| Json | 6,015 | 0 | 0 | 11 |
-| TypeScript | 3,421 | 209 | 546 | 18 |
+| Go | 74,679 | 4,040 | 10,058 | 430 |
+| Json | 6,032 | 0 | 0 | 11 |
+| TypeScript | 3,483 | 219 | 557 | 18 |
 | Tsx | 1,020 | 4 | 96 | 8 |
 | Css | 941 | 18 | 152 | 1 |
 
@@ -33,27 +33,27 @@ Total: **87,232** lines of code across **467** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.13.1` (2026-12-04)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-20
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 3,673 · **Forks**: 166 · **Open issues**: 234 · **Contributors**: 40
+- **Stars**: 3,676 · **Forks**: 166 · **Open issues**: 234 · **Contributors**: 41
 
 ## Totals (cumulative)
 
-- **Releases**: 69 · **Merged PRs**: 466 · **Open PRs**: 24 · **Closed issues**: 188 · **Open issues**: 46 · **Commits**: 718
+- **Releases**: 69 · **Merged PRs**: 471 · **Open PRs**: 20 · **Closed issues**: 189 · **Open issues**: 45 · **Commits**: 723
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-21 | 5 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-21 | 6 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-23 | 13 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-25 | 69 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-30 | 69 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-21 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-22 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-22 | 6 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-24 | 13 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-26 | 69 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-31 | 69 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for surge lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:16:22Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:52:06Z._
