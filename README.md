@@ -38,22 +38,22 @@ Total: **89,397** lines of code across **482** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,689 · **Forks**: 170 · **Open issues**: 236 · **Contributors**: 42
+- **Stars**: 3,690 · **Forks**: 170 · **Open issues**: 236 · **Contributors**: 42
 
 ## Totals (cumulative)
 
-- **Releases**: 69 · **Merged PRs**: 480 · **Open PRs**: 24 · **Closed issues**: 192 · **Open issues**: 44 · **Commits**: 732
+- **Releases**: 69 · **Merged PRs**: 480 · **Open PRs**: 25 · **Closed issues**: 192 · **Open issues**: 44 · **Commits**: 732
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 4 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-10-01 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-03 | 13 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-04 | 69 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-09 | 69 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-12-01 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-02 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-04 | 13 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-05 | 69 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-10 | 69 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for surge lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:46:46Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:45:54Z._
